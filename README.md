@@ -1,1 +1,0 @@
-# Smart-Planting-Project
